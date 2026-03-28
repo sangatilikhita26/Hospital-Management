@@ -15,7 +15,7 @@ The Hospital Management System is a Java-based application developed using data 
 - Doubly Linked List – used to store patient records
 - Array – used for room allocation
 - Linear Search – used to search patient by ID
-- Selection Sort – used to sort patient records by ID
+- Bubble Sort – used to sort patient records by ID
 
 ## Features
 - Add new patient
