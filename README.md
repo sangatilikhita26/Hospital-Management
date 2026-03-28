@@ -30,7 +30,7 @@ Linear Search is used to find a patient by ID by traversing the linked list from
 Time Complexity: O(n)
 
 ## Sorting Algorithm
-Selection Sort is used to sort patient records by patient ID before displaying them.
+Bubble Sort is used to sort patient records by patient ID before displaying them.
 
 Time Complexity: O(n²)
 
